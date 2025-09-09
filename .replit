@@ -1,0 +1,24 @@
+run = "python3 main.py"
+modules = ["python-3.11"]
+
+[packager]
+language = "python"
+
+[unitTest]
+language = "python"
+
+[[ports]]
+localPort = 80
+externalPort = 80
+
+[[ports]]
+localPort = 3000
+externalPort = 3000
+
+[agent]
+expertMode = true
+
+[nix]
+
+[deployment]
+deploymentTarget = "cloudrun"
